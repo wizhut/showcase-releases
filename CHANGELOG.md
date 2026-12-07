@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.3.2 (2026-12-07)
+
+Steam syncs again. Since late October Steam no longer hands its sign-in token out where Showcase asked for it, so every Steam sync failed with 'Your Steam sign-in has expired' and signing in again got stuck on Steam's store page. Showcase now reads the token from the store's sign-in cookie. If Accounts shows Steam as signed out, sign in once more; a Web API key was never affected.
+
 ## 1.3.1 (2026-10-27)
 
 Fixes for 1.3.0. In a country with no English PlayStation Store (Germany, France, Japan and others), PlayStation games were priced in US dollars and left off the collection-value card; Showcase now reads the country's own store. Change poster no longer offers Steam soundtracks, DLC or tools, or GOG games unrelated to the search. The collection-value card's footer fits on one line.
