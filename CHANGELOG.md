@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.3.3 (2026-12-07)
+
+Steam stays signed in. Steam's sign-in token lasts about a day; when it has run out but you're still signed in to Steam, Showcase now renews the store session itself, as Steam's own store pages do, instead of asking you to sign in again.
+
 ## 1.3.2 (2026-12-07)
 
 Steam syncs again. Since late October Steam no longer hands its sign-in token out where Showcase asked for it, so every Steam sync failed with 'Your Steam sign-in has expired' and signing in again got stuck on Steam's store page. Showcase now reads the token from the store's sign-in cookie. If Accounts shows Steam as signed out, sign in once more; a Web API key was never affected.
