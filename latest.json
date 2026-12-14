@@ -1,8 +1,8 @@
 {
-    "version":  "1.3.3",
-    "released":  "2026-12-07",
-    "url":  "https://github.com/wizhut/showcase-releases/releases/download/v1.3.3/Showcase-1.3.3-x64.msi",
-    "sha256":  "a5cc496c112f1ec6e7d63c675f77aca8a3d783040a9b296abc878a2121b428b0",
-    "notes":  "Steam stays signed in. Steam\u0027s sign-in token lasts about a day; when it has run out but you\u0027re still signed in to Steam, Showcase now renews the store session itself, as Steam\u0027s own store pages do, instead of asking you to sign in again.",
+    "version":  "1.4.0",
+    "released":  "2026-12-14",
+    "url":  "https://github.com/wizhut/showcase-releases/releases/download/v1.4.0/Showcase-1.4.0-x64.msi",
+    "sha256":  "53710255dd6098283575ccf45784284f9f11ec9c3d6644727d9dade21114e60f",
+    "notes":  "Free games: a new toolbar button lists what the stores are giving away to keep and claims it without leaving Showcase. Epic\u0027s weekly free games (free now, and the next ones announced), GOG\u0027s giveaway when its home page shows one, and the games Amazon gives Prime members on gaming.amazon.com. Claim opens the game\u0027s own store page in Showcase\u0027s browser and presses the claim button for you; signing in and any \u0027are you human\u0027 check stay yours. It only presses a button that claims a free game, never one that buys or subscribes. Each game says where you already own it, and a game Amazon hands out as a code for another store shows the code with Copy code.",
     "page":  "https://github.com/wizhut/showcase-releases"
 }

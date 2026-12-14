@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.4.0 (2026-12-14)
+
+Free games: a new toolbar button lists what the stores are giving away to keep and claims it without leaving Showcase. Epic's weekly free games (free now, and the next ones announced), GOG's giveaway when its home page shows one, and the games Amazon gives Prime members on gaming.amazon.com. Claim opens the game's own store page in Showcase's browser and presses the claim button for you; signing in and any 'are you human' check stay yours. It only presses a button that claims a free game, never one that buys or subscribes. Each game says where you already own it, and a game Amazon hands out as a code for another store shows the code with Copy code.
+
 ## 1.3.3 (2026-12-07)
 
 Steam stays signed in. Steam's sign-in token lasts about a day; when it has run out but you're still signed in to Steam, Showcase now renews the store session itself, as Steam's own store pages do, instead of asking you to sign in again.
